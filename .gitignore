@@ -27,7 +27,6 @@ venv/
 
 # Parquet and Pickle files
 *.parquet
-*.pkl
 
 # Data files
 *.csv
